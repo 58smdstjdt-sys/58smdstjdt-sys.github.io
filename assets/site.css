@@ -104,6 +104,25 @@ h1,h2,h3,p{margin:0}
 .apu{background:var(--soft);margin-top:72px;padding:32px 0}
 .apu-w{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
 .apu h2{font-size:22px}.apu p{color:var(--mut)}.apu-l{display:flex;gap:18px;align-items:center;flex-wrap:wrap}
+/* Sovelluksen oma sivu */
+.murut{font-size:14px;color:#B9C8E6;margin-bottom:22px}.murut a{color:#DCE6F7}.murut [aria-current]{color:#fff}
+.sov-otsikko{display:flex;align-items:center;gap:20px}.sov-otsikko img{border-radius:22px;box-shadow:0 8px 24px rgba(2,10,40,.4)}
+.sov-otsikko h1{font-size:clamp(34px,5vw,52px);line-height:1.05}.sov-otsikko .ala{color:#DCE6F7;font-size:20px;font-weight:600;margin-top:4px}
+.sovellus-ylä .lead{margin-top:20px}.sovellus-ylä .nappi{background:#fff;color:#021440}
+.vertailu.iso{margin-top:36px;border-radius:18px;overflow:hidden;aspect-ratio:2.17/1;box-shadow:0 0 0 1px rgba(140,189,242,.22),0 18px 40px rgba(2,10,40,.35)}
+.kuvaus{max-width:46em}.kuvaus h2{font-size:28px;margin-bottom:14px}.kuvaus p{margin-bottom:12px}
+.ominaisuudet{margin:6px 0 18px;padding:0;list-style:none}
+.ominaisuudet li{position:relative;padding:10px 0 10px 30px;border-top:1px solid var(--line)}
+.ominaisuudet li::before{content:"";position:absolute;left:4px;top:19px;width:10px;height:10px;border-radius:50%;background:var(--acc)}
+.galleria{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.galleria figure{margin:0}.galleria img{width:100%;height:auto;display:block;border-radius:14px;border:1px solid var(--line)}
+.galleria figcaption{color:var(--mut);font-size:15px;margin-top:8px}
+.tiedot{display:grid;grid-template-columns:1fr 1fr 1fr;gap:24px;margin:0;border-top:4px solid var(--acc);padding-top:20px}
+.tiedot dt{font-size:15px;color:var(--mut);font-weight:600;margin-bottom:4px}.tiedot dd{margin:0}
+.ryhmat.kaksi{grid-template-columns:repeat(2,1fr)}
+.uusi .lue{margin-top:14px}.uusi .lue a{color:#8CBDF2;font-weight:600}
+.app-t h4 a{color:var(--fg);text-decoration:none}.app-t h4 a:hover{text-decoration:underline;color:var(--acc)}
+@media (max-width:760px){.galleria,.tiedot,.ryhmat.kaksi{grid-template-columns:1fr}.sov-otsikko img{width:72px;height:72px;border-radius:17px}.vertailu.iso{margin-top:28px}}
 @media (prefers-color-scheme:dark){.nappi{color:#021440}.nappi.toinen{color:var(--acc)}}
 @media (max-width:760px){
 .uusi,.kausi,.video{grid-template-columns:1fr}.uusi .t,.kausi .t{padding:24px}.esittely{padding:36px 0 44px}
