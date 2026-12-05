@@ -35,12 +35,13 @@ h1,h2,h3,p{margin:0}
 .app-l span{display:flex;gap:14px;flex-wrap:wrap;justify-content:flex-end}
 .app-l .kaupat a{color:var(--mut);font-weight:500}
 .txt p{max-width:46em;margin-bottom:10px}
-.contact dl{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin:0;border-top:4px solid var(--acc);padding-top:22px}
+.contact dl{display:grid;grid-template-columns:1fr 1fr 1fr 1.6fr;gap:24px;margin:0;border-top:4px solid var(--acc);padding-top:22px}
 .contact dt{font-size:15px;color:var(--mut);font-weight:600;margin-bottom:4px}
 .contact dd{margin:0}
 .note{color:var(--mut);font-size:15px}
 .foot{margin-top:64px;border-top:1px solid var(--line);padding:24px 0 40px;color:var(--mut);font-size:15px}
 .foot .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.foot-l{display:flex;gap:18px;flex-wrap:wrap}
 .nf{padding-top:56px;padding-bottom:80px}.nf section{margin-bottom:32px}.nf h1{font-size:30px;margin-bottom:8px}
 @media (max-width:760px){
 .tasks{grid-template-columns:1fr}
@@ -48,6 +49,6 @@ h1,h2,h3,p{margin:0}
 .app img{width:48px;height:48px;border-radius:11px}
 .app-l{grid-column:2;align-items:flex-start}
 .app-l span{justify-content:flex-start}
-.contact dl{grid-template-columns:1fr}
+.contact dl{grid-template-columns:1fr 1fr}
 .hero{padding:36px 0}
 }
