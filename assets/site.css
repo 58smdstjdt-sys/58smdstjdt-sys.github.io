@@ -43,7 +43,8 @@ h1,h2,h3,p{margin:0}
 .app{display:grid;grid-template-columns:56px minmax(0,1fr) auto;gap:18px;align-items:center;padding:14px 0;border-top:1px solid var(--line)}
 .app:last-child{border-bottom:1px solid var(--line)}
 .app img{width:56px;height:56px;border-radius:13px;display:block;background:var(--soft)}
-.app h3{font-size:17px}
+.app h4{font-size:17px;margin:0}
+.ryhma-ots{font-size:15px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--acc);margin:28px 0 4px;scroll-margin-top:16px}
 .app p{color:var(--mut);font-size:15px}
 .app-l{display:flex;flex-direction:column;align-items:flex-end;gap:4px;font-size:15px;font-weight:600}
 .app-l span{display:flex;gap:14px;flex-wrap:wrap;justify-content:flex-end}
@@ -57,7 +58,57 @@ h1,h2,h3,p{margin:0}
 .foot .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 .foot-l{display:flex;gap:6px 18px;flex-wrap:wrap}
 .nf{padding-top:56px;padding-bottom:80px}.nf section{margin-bottom:32px}.nf h1{font-size:30px;margin-bottom:8px}
+/* Etusivu (suunta A) */
+.chip{display:inline-block;font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--acc);margin-bottom:10px}
+.nappi{display:inline-flex;align-items:center;padding:11px 18px;border-radius:10px;background:var(--acc);color:#fff;text-decoration:none;font-size:15px;font-weight:700}
+.nappi.toinen{background:transparent;color:var(--acc);box-shadow:inset 0 0 0 2px var(--acc)}
+.napit{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+.esittely{background:var(--top);color:#fff;padding:56px 0 64px}
+.esittely h1{font-size:clamp(34px,5.4vw,56px);line-height:1.08;max-width:15em;letter-spacing:-.01em}
+.esittely .lead{color:#B9C8E6;max-width:36em;margin-top:14px}
+.uusi{margin-top:44px;display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);background:#0B1F52;border-radius:18px;overflow:hidden;box-shadow:0 0 0 1px rgba(140,189,242,.18)}
+.vertailu{position:relative;min-height:100%}.vertailu img{display:block;width:100%;height:100%;object-fit:cover}
+.vertailu .jalkeen{position:absolute;inset:0;clip-path:inset(0 0 0 50%)}
+.vertailu::after{content:"";position:absolute;top:0;bottom:0;left:50%;width:2px;margin-left:-1px;background:rgba(255,255,255,.85)}
+.vuosi{position:absolute;bottom:14px;background:rgba(2,20,64,.8);color:#fff;font-size:13px;font-weight:600;padding:5px 10px;border-radius:7px}
+.v0{left:14px}.v100{right:14px}
+.uusi .t{padding:34px 34px 36px}.uusi .chip{color:#8CBDF2}
+.uusi .nimi{font-size:32px;display:flex;align-items:center;gap:12px}.uusi .nimi img{border-radius:12px}
+.uusi .ala{font-size:19px;color:#DCE6F7;font-weight:600;margin:6px 0 12px}.uusi p{color:#B9C8E6;font-size:16px}
+.uusi .nappi{background:#fff;color:#021440}.uusi .nappi.toinen{background:transparent;color:#fff;box-shadow:inset 0 0 0 2px rgba(255,255,255,.5)}
+.uusi a:focus-visible,.kausi a:focus-visible{outline-color:#fff}
+.kausi{margin-top:72px;border-radius:18px;overflow:hidden;display:grid;grid-template-columns:1fr minmax(0,1.2fr);background:radial-gradient(ellipse at 20% 0%,#1B3A7A 0%,#0A1A45 55%,#061233 100%);color:#fff}
+.kausi .t{padding:40px}.kausi .chip{color:#F2C46D}
+.kausi h2{font-family:Georgia,"Times New Roman",serif;font-style:italic;font-size:32px;font-weight:600;line-height:1.25}
+.kausi p{color:#C8D3EA;margin-top:10px}.kausi .kausi-nimi{color:#fff;font-weight:600;margin-top:14px}
+.kausi img{width:100%;height:100%;object-fit:cover;display:block}
+.kausi .nappi{background:#F2C46D;color:#1A1405}.kausi .nappi.toinen{background:transparent;color:#F2C46D;box-shadow:inset 0 0 0 2px #F2C46D}
+.osio{margin-top:72px}
+.osio-ots{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:4px 12px;margin-bottom:22px}.osio-ots h2{font-size:28px}
+.ryhmat{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.ryhma{display:block;background:var(--card);border:2px solid var(--line);border-radius:14px;padding:18px 20px;color:var(--fg);text-decoration:none;transition:border-color .15s}
+.ryhma:hover{border-color:var(--acc)}
+.ryhma .ik{display:flex;gap:6px;margin-bottom:14px}.ryhma .ik img{border-radius:10px;display:block}
+.ryhma h3{font-size:18px;display:flex;justify-content:space-between;gap:8px}.ryhma h3 span{color:var(--acc)}
+.ryhma p{color:var(--mut);font-size:15px;margin-top:4px}
+.video{display:grid;grid-template-columns:minmax(0,1.1fr) 1fr;gap:28px;align-items:center}
+.video .kuva{position:relative;display:block;border-radius:14px;overflow:hidden;aspect-ratio:16/9}
+.video .kuva img{width:100%;height:100%;object-fit:cover;display:block}
+.play{position:absolute;left:50%;top:50%;width:64px;height:44px;margin:-22px 0 0 -32px;background:rgba(2,20,64,.85);border-radius:12px}
+.play::after{content:"";position:absolute;left:26px;top:13px;border-left:16px solid #fff;border-top:9px solid transparent;border-bottom:9px solid transparent}
+.video h2{font-size:22px;margin:2px 0 8px}.video h2 a{color:var(--fg);text-decoration:none}.video h2 a:hover{text-decoration:underline}
+.video p{color:var(--mut);font-size:15px}
+.faktat{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.faktat div{border-top:3px solid var(--acc);padding-top:12px}.faktat b{display:block;font-size:26px;line-height:1.2}.faktat span{color:var(--mut);font-size:15px}
+.kurssit{color:var(--mut);margin-top:28px}.kurssit b{color:var(--fg)}
+.apu{background:var(--soft);margin-top:72px;padding:32px 0}
+.apu-w{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+.apu h2{font-size:22px}.apu p{color:var(--mut)}.apu-l{display:flex;gap:18px;align-items:center;flex-wrap:wrap}
+@media (prefers-color-scheme:dark){.nappi{color:#021440}.nappi.toinen{color:var(--acc)}}
 @media (max-width:760px){
+.uusi,.kausi,.video{grid-template-columns:1fr}.uusi .t,.kausi .t{padding:24px}.esittely{padding:36px 0 44px}
+.vertailu{aspect-ratio:2.17/1}.uusi .nimi{font-size:26px}.kausi h2{font-size:26px}
+.ryhmat{grid-template-columns:1fr}.faktat{grid-template-columns:1fr 1fr}.osio,.kausi{margin-top:52px}
 .tasks{grid-template-columns:1fr}
 .app{grid-template-columns:48px minmax(0,1fr);gap:14px;align-items:start}
 .app img{width:48px;height:48px;border-radius:11px}
