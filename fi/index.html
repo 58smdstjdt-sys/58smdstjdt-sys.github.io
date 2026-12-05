@@ -8,6 +8,9 @@
 <link rel="canonical" href="https://someset.eu/fi/">
 <link rel="alternate" hreflang="en" href="https://someset.eu/">
 <link rel="alternate" hreflang="fi" href="https://someset.eu/fi/">
+<link rel="alternate" hreflang="de" href="https://someset.eu/de/">
+<link rel="alternate" hreflang="es" href="https://someset.eu/es/">
+<link rel="alternate" hreflang="fr" href="https://someset.eu/fr/">
 <link rel="alternate" hreflang="x-default" href="https://someset.eu/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Someset">
@@ -16,6 +19,10 @@
 <meta property="og:url" content="https://someset.eu/fi/">
 <meta property="og:image" content="https://someset.eu/assets/og.png">
 <meta property="og:locale" content="fi_FI">
+<meta property="og:locale:alternate" content="en_GB">
+<meta property="og:locale:alternate" content="de_DE">
+<meta property="og:locale:alternate" content="es_ES">
+<meta property="og:locale:alternate" content="fr_FR">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="color-scheme" content="light dark">
 <link rel="icon" href="/assets/favicon-48.png" sizes="48x48" type="image/png">
@@ -28,7 +35,8 @@
 <a class="skip" href="#main">Siirry sisältöön</a>
 <header class="top"><div class="w">
 <a class="brand" href="/fi/"><img src="/assets/merkki-64.png" alt="" width="32" height="32">Someset</a>
-<nav aria-label="Sovellukset"><a href="#apps">Sovellukset</a><a href="#privacy">Tietosuoja</a><a href="#contact">Yhteystiedot</a><a href="/" lang="en" hreflang="en">In English</a></nav>
+<div class="top-r"><nav aria-label="Sovellukset"><a href="#apps">Sovellukset</a><a href="#privacy">Tietosuoja</a><a href="#contact">Yhteystiedot</a></nav>
+<details class="kieli"><summary aria-label="Kieli: Suomi"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9.5"/><path d="M2.5 12h19M12 2.5c2.6 2.8 3.9 6 3.9 9.5s-1.3 6.7-3.9 9.5M12 2.5C9.4 5.3 8.1 8.5 8.1 12s1.3 6.7 3.9 9.5"/></svg><span>Suomi</span></summary><ul><li><a href="/" lang="en" hreflang="en">English</a></li><li><a href="/fi/" lang="fi" hreflang="fi" aria-current="page">Suomi</a></li><li><a href="/de/" lang="de" hreflang="de">Deutsch</a></li><li><a href="/es/" lang="es" hreflang="es">Español</a></li><li><a href="/fr/" lang="fr" hreflang="fr">Français</a></li></ul></details></div>
 </div></header>
 <main id="main">
 <section class="hero"><div class="w">
@@ -101,7 +109,10 @@
 </dl></section>
 </div>
 </main>
-<footer class="foot"><div class="w"><span>© 2026 Someset Oy · Y-tunnus 3147312-6</span><span class="foot-l"><a href="https://www.youtube.com/@SomesetOy" rel="me">YouTube</a><a href="https://www.instagram.com/someset_oy/" rel="me">Instagram</a><a href="/" lang="en" hreflang="en">In English</a></span></div></footer>
+<footer class="foot"><div class="w"><span>© 2026 Someset Oy · Y-tunnus 3147312-6</span><span class="foot-l"><a href="https://www.youtube.com/@SomesetOy" rel="me">YouTube</a><a href="https://www.instagram.com/someset_oy/" rel="me">Instagram</a></span><nav class="foot-l" aria-label="Kieli"><a href="/" lang="en" hreflang="en">English</a><a href="/de/" lang="de" hreflang="de">Deutsch</a><a href="/es/" lang="es" hreflang="es">Español</a><a href="/fr/" lang="fr" hreflang="fr">Français</a></nav></div></footer>
 
+<script>(()=>{const d=document.querySelector('.kieli');if(!d)return;
+document.addEventListener('click',e=>{if(d.open&&!d.contains(e.target))d.open=false});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&d.open){d.open=false;d.querySelector('summary').focus()}});})();</script>
 </body>
 </html>
